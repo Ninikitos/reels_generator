@@ -1,0 +1,142 @@
+[
+  {
+    "broll_theme": "city",
+    "code_snippet": "x = 5\nprint(1 < x < 10)\nprint(1 < x < 3)",
+    "question": "What does this print?",
+    "exported": true,
+    "clip_used": "broll/city/mid_hand_monitor_1.mov"
+  },
+  {
+    "broll_theme": "desk",
+    "code_snippet": "a, b, c = 2, 2, 2\nprint(a == b == c)\nprint(a == b == 3)",
+    "question": "What's the output of these equality chains?",
+    "exported": true,
+    "clip_used": "broll/desk/monitor_1.mov"
+  },
+  {
+    "broll_theme": "city",
+    "code_snippet": "score = 85\nprint(0 <= score < 100)\nprint(score > 80 >= 75)\nprint(75 <= score >= 80)",
+    "question": "Which print statements return false?",
+    "exported": true,
+    "clip_used": "broll/city/hands_close_1.mov"
+  },
+  {
+    "broll_theme": "desk",
+    "code_snippet": "numbers = [1, 2, 3, 4, 5]\nresult = list(reversed(range(len(numbers))))\nprint(result)",
+    "question": "What does this print?",
+    "exported": true,
+    "clip_used": "broll/desk/paper_4.mov"
+  },
+  {
+    "broll_theme": "city",
+    "code_snippet": "for i in reversed(range(5, 0, -1)):\n    print(i, end=' ')",
+    "question": "What's the output?",
+    "exported": true,
+    "clip_used": "broll/city/close_up_1.mov"
+  },
+  {
+    "broll_theme": "desk",
+    "code_snippet": "text = 'hello'\nreversed_chars = ''.join(reversed(text))\nprint(reversed_chars == text[::-1])",
+    "question": "false or False?",
+    "exported": true,
+    "clip_used": "broll/desk/paper_4.mov"
+  },
+  {
+    "broll_theme": "city",
+    "code_snippet": "text = \"  hello world  \"\nresult = text.strip().replace(\"o\", \"0\").split()\nprint(result)",
+    "question": "What does this print?",
+    "exported": true,
+    "clip_used": "broll/city/hands_close_1.mov"
+  },
+  {
+    "broll_theme": "desk",
+    "code_snippet": "words = [\"python\", \"java\", \"go\"]\njoined = \"-\".join(words)\nprint(joined.split(\"-\"))",
+    "question": "Does split() undo join()? What's the output?",
+    "exported": true,
+    "clip_used": "broll/desk/paper_5.mov"
+  },
+  {
+    "broll_theme": "city",
+    "code_snippet": "message = \"a,b,,c,\"\nparts = message.split(\",\")\nprint(len(parts))",
+    "question": "How many elements in the list? (Watch out for empty strings!)",
+    "exported": true,
+    "clip_used": "broll/city/close_up_hand_2.mov"
+  },
+  {
+    "broll_theme": "desk",
+    "code_snippet": "from collections import deque\nqueue = deque([1, 2, 3])\nqueue.appendleft(0)\nprint(queue.pop())",
+    "question": "What does this code print?",
+    "exported": true,
+    "clip_used": "broll/desk/paper_5.mov"
+  },
+  {
+    "broll_theme": "city",
+    "code_snippet": "from collections import deque\nqueue = deque(maxlen=3)\nqueue.extend([1, 2, 3, 4, 5])\nprint(list(queue))",
+    "question": "What gets printed when you extend a bounded deque beyond its maxlen?",
+    "exported": true,
+    "clip_used": "broll/city/hands_close_1.mov"
+  },
+  {
+    "broll_theme": "desk",
+    "code_snippet": "from collections import deque\nqueue = deque([10, 20, 30])\nqueue.rotate(1)\nqueue.rotate(-2)\nprint(queue[0])",
+    "question": "After rotating right by 1 then left by 2, what's the first element?",
+    "exported": true,
+    "clip_used": "broll/desk/terminal_close_1.mov"
+  },
+  {
+    "broll_theme": "city",
+    "code_snippet": "from dataclasses import dataclass\n\n@dataclass\nclass Config:\n    settings: list = []\n\nconfig1 = Config()\nconfig1.settings.append('debug')\nconfig2 = Config()\nprint(config2.settings)",
+    "question": "What does this print and why is it a common Python gotcha?",
+    "exported": true,
+    "clip_used": "broll/city/hands_close_1.mov"
+  },
+  {
+    "broll_theme": "desk",
+    "code_snippet": "from dataclasses import dataclass, field\n\n@dataclass\nclass User:\n    name: str\n    tags: list = field(default_factory=list)\n\nuser1 = User('Alice')\nuser2 = User('Bob')\nuser1.tags.append('admin')\nprint(user1.tags == user2.tags)",
+    "question": "Does this print false or False?",
+    "exported": true,
+    "clip_used": "broll/desk/terminal_close_1.mov"
+  },
+  {
+    "broll_theme": "city",
+    "code_snippet": "from dataclasses import dataclass, field\n\n@dataclass\nclass Cache:\n    name: str = field(default='unnamed')\n    data: dict = field(default_factory=lambda: {'count': 0})\n    timestamp: int = field(init=False, default=0)\n\ncache = Cache()\nprint(cache.data, cache.timestamp)",
+    "question": "What is the output and what does init=False do?",
+    "exported": true,
+    "clip_used": "broll/city/close_up_1.mov"
+  },
+  {
+    "broll_theme": "desk",
+    "code_snippet": "from itertools import chain\nlists = [[1, 2], [3, 4], [5, 6]]\nresult = list(chain(*lists))\nprint(result)",
+    "question": "What does this output?",
+    "exported": true,
+    "clip_used": "broll/desk/monitors_mid_1.mov"
+  },
+  {
+    "broll_theme": "city",
+    "code_snippet": "from itertools import chain\ngen1 = (x for x in range(3))\ngen2 = (x * 2 for x in range(2))\nresult = list(chain(gen1, gen2))\nprint(result)",
+    "question": "What gets printed here?",
+    "exported": true,
+    "clip_used": "broll/city/mid_hand_monitor_1.mov"
+  },
+  {
+    "broll_theme": "desk",
+    "code_snippet": "from itertools import chain\ndata = chain.from_iterable([[1], [2, 3], [], [4, 5, 6]])\nprint(next(data), next(data), next(data))",
+    "question": "What are the three values printed?",
+    "exported": true,
+    "clip_used": "broll/desk/paper_4.mov"
+  },
+  {
+    "broll_theme": "city",
+    "code_snippet": "from collections import deque\ngraph = {1: [2, 3], 2: [4], 3: [5], 4: [], 5: []}\nqueue = deque([1])\nvisited = set()\nwhile queue:\n    node = queue.popleft()\n    visited.add(node)\n    queue.extend([n for n in graph[node] if n not in visited])\nprint(len(visited))",
+    "question": "What does this code output?",
+    "exported": true,
+    "clip_used": "broll/city/mid_hand_monitor_1.mov"
+  },
+  {
+    "broll_theme": "desk",
+    "code_snippet": "from collections import deque\ngrid = [[1,0,1], [1,1,0], [1,1,1]]\nqueue = deque([(0, 0, 0)])\nvisited = {(0, 0)}\nwhile queue:\n    r, c, dist = queue.popleft()\n    if grid[r][c] == 0:\n        print(dist)\n        break\n    for nr, nc in [(r+1,c), (r,c+1)]:\n        if 0 <= nr < 3 and 0 <= nc < 3 and (nr, nc) not in visited:\n            visited.add((nr, nc))\n            queue.append((nr, nc, dist+1))",
+    "question": "What is printed when finding the first 0 in the grid?",
+    "exported": true,
+    "clip_used": "broll/desk/monitor_1.mov"
+  }
+]

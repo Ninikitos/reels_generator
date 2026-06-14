@@ -1,0 +1,14 @@
+[project]
+name = "reels-generator"
+version = "0.1.0"
+description = "Automation tool for reasearch topics and creation of codinig quizes videos"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "anthropic>=0.107.1",
+    "moviepy>=2.2.1",
+    "pillow>=11.3.0",
+    "pygments>=2.20.0",
+    "python-dotenv>=1.2.2",
+]
+
